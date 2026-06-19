@@ -108,8 +108,11 @@ The system employs a multi-criteria optimization approach:
 ## Getting Started
 
 ### Prerequisites
-- [Specify your programming language requirements]
-- [List any dependencies or libraries]
+- C++20
+- Linux
+- cmake
+- gcc compiler
+- Decent knowledge of Data structures and Algorithm
 
 ### Installation
 
@@ -118,19 +121,12 @@ The system employs a multi-criteria optimization approach:
 git clone https://github.com/Ashutosh2186/shortest-latency-system.git
 cd shortest-latency-system
 
-# Install dependencies (if applicable)
-# [Add installation commands]
+# Install dependencies
+# setup wsl2 if you are on windows
+# install ubuntu-26.04 after wsl2 setup
+# make sure wsl2 is being used  run (wsl -l -v) on powershell it must show version2
 ```
 
-### Usage Example
-
-```python
-# [Add basic usage example showing how to:
-# 1. Create a network graph
-# 2. Define server capacities
-# 3. Run the assignment algorithm
-# 4. Display results]
-```
 
 ## Performance Metrics
 
@@ -142,20 +138,6 @@ The system evaluates solutions based on:
 - **Capacity Utilization**: Percentage of server capacity being used
 - **Execution Time**: Algorithm runtime complexity analysis
 
-## Algorithm Complexity
-
-- **Time Complexity**: O(n log n) [or specify based on your implementation]
-- **Space Complexity**: O(n + m) [where n = nodes, m = edges]
-
-## Testing
-
-```bash
-# Run test suite
-# [Add test commands]
-
-# Test with sample graph
-# [Add example]
-```
 
 ## Future Enhancements
 
@@ -186,23 +168,11 @@ Contributions are welcome! Please:
 
 ## License
 
-[Specify your license - e.g., MIT, Apache 2.0, etc.]
+MIT LICENCE
 
 ## Author
 
 **Ashutosh2186**
-
-## Acknowledgments
-
-- [List any references, papers, or inspirations]
-- [Credit any collaborators or resources]
-
-## References
-
-- [Add relevant academic papers or resources about load balancing]
-- [Graph algorithms references]
-- [Network optimization resources]
-
 ---
 
 **Last Updated**: June 2026
